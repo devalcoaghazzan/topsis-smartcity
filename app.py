@@ -6,9 +6,9 @@ import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="TOPSIS - Pemilihan Teknologi Smart City", layout="wide")
 
-# -----------------------
+# ------------------------
 # Simple auth (hard-coded)
-# -----------------------
+# ------------------------
 # Dua akun yang diizinkan:
 # 1) admin / admin123
 # 2) superus / superusr123
@@ -302,3 +302,4 @@ st.caption("Dibuat dengan Streamlit — Sesuaikan kriteria, bobot, dan data alte
 # Footer: cara menjalankan
 st.sidebar.markdown("---")
 st.sidebar.markdown("**Cara menjalankan:** simpan file ini (mis. app.py) lalu jalankan `streamlit run app.py` pada terminal.")
+
